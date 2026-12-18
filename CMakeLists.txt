@@ -24,4 +24,4 @@ qt_add_executable(imageviewer
 
 target_link_libraries(imageviewer PRIVATE Qt6::Core Qt6::Widgets Qt6::Concurrent Qt6::OpenGLWidgets)
 
-
+install(TARGETS imageviewer DESTINATION bin)
